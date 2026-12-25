@@ -42,7 +42,7 @@ urlpatterns = [
         views.category_posts,
         name='category_posts',
     ),
-    path('profile/edit/', views.edit_profile, name='edit_profile'),
+    path('profile/me/edit/', views.edit_profile, name='edit_profile'),
     path(
         'profile/<str:username>/',
         views.profile,
